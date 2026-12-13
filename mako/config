@@ -1,0 +1,37 @@
+font=JetBrainsMono Nerd Font 11
+background-color=#0b0718ee
+text-color=#e0dcff
+border-color=#00cfff
+border-size=2
+border-radius=10
+progress-color=over #ff39c6
+
+width=380
+height=130
+margin=12
+padding=14
+outer-margin=8
+anchor=top-right
+layer=overlay
+sort=-time
+default-timeout=6000
+ignore-timeout=0
+
+max-visible=5
+max-history=20
+
+[urgency=low]
+border-color=#00cfff
+text-color=#c7c4e8
+default-timeout=4000
+
+[urgency=normal]
+border-color=#ff39c6
+text-color=#e0dcff
+default-timeout=6000
+
+[urgency=critical]
+border-color=#ff3864
+text-color=#ffffff
+background-color=#260914
+default-timeout=0

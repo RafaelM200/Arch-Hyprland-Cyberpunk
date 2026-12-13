@@ -1,0 +1,33 @@
+
+window#osd {
+  background: rgba(12, 16, 30, 0.94);
+  border: 2px solid #00cfff;
+  border-radius: 18px;
+  padding: 12px 18px;
+}
+
+window#osd label {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+window#osd image {
+  color: #00cfff;
+}
+
+window#osd progressbar {
+  min-height: 8px;
+  border-radius: 8px;
+}
+
+window#osd progressbar trough {
+  background: rgba(255, 57, 198, 0.22);
+  border-radius: 8px;
+  min-height: 8px;
+}
+
+window#osd progressbar progress {
+  background: #00cfff;
+  border-radius: 8px;
+  min-height: 8px;
+}
