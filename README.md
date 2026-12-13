@@ -1,23 +1,23 @@
 # Arch Linux + Hyprland, tema cyberpunk
 
+As minhas configurações de um ambiente de trabalho **Arch Linux** com **Hyprland**, num tema cyberpunk (cyan e rosa neon sobre fundo escuro), feitas para um portátil **ASUS**. Funciona bem em conjunto com o [CyberCore](https://github.com/RafaelM200/cybercore).
+
 ## Capturas de ecrã
 
 ### Ambiente de trabalho
-![Desktop](imagens/captura-desktop.png)
+![Desktop](Imagens/captura-desktop.png)
 
 ### Com o Firefox
-![Firefox](imagens/captura-firefox.png)
+![Firefox](Imagens/captura-firefox.png)
 
 ### Com o terminal
-![Terminal](imagens/captura-terminal.png)
+![Terminal](Imagens/captura-terminal.png)
 
 ### Ecrã de bloqueio
-![Bloqueio](imagens/captura-bloqueio.png)
+![Bloqueio](Imagens/captura-bloqueio.png)
 
 ### Ecrã de login
-![Login](imagens/captura-login.jpg)
-
-As minhas configurações de um ambiente de trabalho **Arch Linux** com **Hyprland**, num tema cyberpunk (cyan e rosa neon sobre fundo escuro), feitas para um portátil **ASUS**. Funciona bem em conjunto com o [CyberCore](https://github.com/RafaelM200/cybercore).
+![Login](Imagens/captura-login.png)
 
 ## O que inclui
 
