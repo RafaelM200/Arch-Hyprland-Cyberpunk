@@ -1,0 +1,113 @@
+
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background: rgba(9, 8, 23, 0.88);
+    color: #00cfff;
+    border-bottom: 2px solid #ff39c6;
+    box-shadow: 0 0 14px rgba(0, 207, 255, 0.35);
+}
+
+/* Areas de trabalho */
+#workspaces {
+    margin: 5px 8px;
+}
+
+#workspaces button {
+    padding: 0 12px;
+    margin: 0 3px;
+    color: #8888aa;
+    background: rgba(20, 12, 38, 0.55);
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+#workspaces button:hover {
+    color: #ffffff;
+    background: rgba(0, 207, 255, 0.20);
+    box-shadow: inset 0 0 8px rgba(0, 207, 255, 0.35);
+}
+
+#workspaces button.active {
+    color: #ffffff;
+    background: rgba(0, 207, 255, 0.20);
+    border-bottom: 2px solid #00cfff;
+    box-shadow: inset 0 -8px 12px -10px #00cfff;
+}
+
+/* Nome da janela */
+#window {
+    color: #c7c4e8;
+    margin-left: 8px;
+    padding: 0 10px;
+}
+
+/* Relogio central */
+#clock {
+    color: #ff39c6;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 0 16px;
+    margin: 5px 0;
+    background: rgba(255, 57, 198, 0.08);
+    border-bottom: 1px solid #ff39c6;
+    border-radius: 6px;
+}
+
+/* Indicadores do sistema */
+#network,
+#cpu,
+#memory,
+#battery,
+#tray {
+    padding: 0 10px;
+    margin: 6px 2px;
+    color: #00cfff;
+    background: rgba(0, 207, 255, 0.06);
+    border-radius: 5px;
+    transition: all 0.2s ease;
+}
+
+#network:hover,
+#cpu:hover,
+#memory:hover,
+#battery:hover,
+#tray:hover {
+    color: #ff39c6;
+    background: rgba(255, 57, 198, 0.12);
+}
+
+/* Bateria fraca */
+#battery.warning {
+    color: #ffe66d;
+}
+
+#battery.critical {
+    color: #ff3864;
+    font-weight: bold;
+}
+
+#battery.charging {
+    color: #39ff88;
+}
+#custom-quickmenu {
+    color: #00cfff;
+    background: rgba(255, 57, 198, 0.10);
+    border: 1px solid #ff39c6;
+    border-radius: 6px;
+    padding: 0 12px;
+    margin: 5px 6px;
+    font-weight: bold;
+}
+
+#custom-quickmenu:hover {
+    color: #ffffff;
+    background: rgba(0, 207, 255, 0.20);
+    box-shadow: 0 0 10px rgba(0, 207, 255, 0.45);
+}

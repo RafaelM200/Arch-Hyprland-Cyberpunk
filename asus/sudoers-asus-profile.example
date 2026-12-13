@@ -1,0 +1,4 @@
+# Permite mudar o perfil térmico sem pedir palavra-passe.
+# Substitui "o_teu_utilizador" pelo teu nome de utilizador e cria o ficheiro com:
+#   sudo visudo -f /etc/sudoers.d/asus-profile
+o_teu_utilizador ALL=(root) NOPASSWD: /usr/local/bin/set-asus-profile

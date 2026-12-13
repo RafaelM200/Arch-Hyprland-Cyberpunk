@@ -1,0 +1,6 @@
+#!/bin/sh
+case "$1" in
+    quiet|balanced|performance) ;;
+    *) exit 2 ;;
+esac
+printf '%s' "$1" > /sys/firmware/acpi/platform_profile

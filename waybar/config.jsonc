@@ -1,0 +1,70 @@
+
+{
+    "layer": "top",
+    "position": "top",
+    "height": 36,
+    "spacing": 8,
+
+    "modules-left": [
+        "custom/quickmenu",
+        "custom/cybercore",
+        "hyprland/workspaces",
+        "hyprland/window"
+    ],
+
+    "modules-center": [
+        "clock"
+    ],
+
+    "modules-right": [
+        "network",
+        "cpu",
+        "memory",
+        "battery",
+        "tray"
+    ],
+
+    "custom/cybercore": {
+        "format": "󰖟  CYBERCORE",
+        "tooltip": false,
+        "on-click": "python ~/CyberCore/cybercore.py"
+    },
+
+    "custom/quickmenu": {
+        "format": "󰍜  MENU",
+        "tooltip": false,
+        "on-click": "~/.config/waybar/scripts/quick-menu.sh"
+    },
+
+    "clock": {
+        "format": "  {:%H:%M  |  %d/%m/%Y}",
+        "tooltip": true,
+        "on-click": "yad --calendar --title='Calendário' --width=300 --height=250"
+    },
+
+    "cpu": {
+        "format": "CPU {usage}%",
+        "tooltip": false,
+        "on-click": "kitty -e btop"
+    },
+
+    "memory": {
+        "format": "RAM {}%",
+        "tooltip": true,
+        "on-click": "kitty -e btop"
+    },
+
+    "network": {
+        "format-wifi": "WIFI {essid}",
+        "format-ethernet": "LAN",
+        "format-disconnected": "SEM REDE",
+        "tooltip": true,
+        "on-click": "kitty -e nmtui"
+    },
+
+    "battery": {
+        "format": "BAT {capacity}%",
+        "tooltip": true,
+        "on-click": "kitty -e sh -c 'upower -i $(upower -e | grep BAT | head -n 1); read -p \"Prima Enter para fechar...\"'"
+    },
+}
