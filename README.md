@@ -47,6 +47,8 @@ A imagem foi editada com IA para ocultar o meu nome de utilizador.
 | `Super + ←` / `→` | Mover o foco entre janelas |
 | `Super + M` | Mostrar o ambiente de trabalho / restaurar as janelas |
 | `Super + C` | Abrir o CyberCore |
+| `Print` | Capturar o ecrã todo (guarda em `~/Pictures`) |
+| `Shift + Print` | Capturar uma área escolhida com o rato |
 | `Fn + F6` (`XF86TouchpadToggle`) | Ligar ou desligar o touchpad |
 | Volume, brilho e microfone | Teclas multimédia, com indicador no ecrã (SwayOSD) |
 
